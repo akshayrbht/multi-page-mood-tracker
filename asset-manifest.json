@@ -1,0 +1,10 @@
+{
+  "files": {
+    "main.js": "/multi-page-mood-tracker/static/js/main.1d563570.js",
+    "index.html": "/multi-page-mood-tracker/index.html",
+    "main.1d563570.js.map": "/multi-page-mood-tracker/static/js/main.1d563570.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.1d563570.js"
+  ]
+}
